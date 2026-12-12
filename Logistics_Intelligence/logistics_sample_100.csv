@@ -1,0 +1,101 @@
+Record_ID,Transaction_Date,Unit,Base_Location,Vehicle_ID,Vehicle_Type,Mission_Type,Distance_KM,Fuel_Used_Litres,Maintenance_Cost_INR,Spare_Parts_Used,Operational_Status,Delivery_Delay_Hours
+1,2026-01-17,Echo,Leh,VEH-011,APC,Supply,747,137.5,716.0,12,Completed,9.6
+2,2026-05-20,Alpha,Guwahati,VEH-025,Fuel_Tanker,Medical,939,41.8,2596.0,11,Completed,21.5
+3,2026-04-28,Echo,Jaisalmer,VEH-001,Jeep,Maintenance,892,126.5,11347.0,8,Completed,16.1
+4,2026-03-20,Alpha,Pune,VEH-027,APC,Maintenance,178,128.1,44266.0,14,In Progress,5.7
+5,2026-03-19,Delta,Jaisalmer,VEH-017,Ambulance,Patrol,995,105.2,23217.0,2,Completed,20.5
+6,2026-06-04,Delta,Leh,VEH-005,Ambulance,Transport,653,117.4,35624.0,14,Completed,8.4
+7,2026-01-16,Delta,Pune,VEH-010,Ambulance,Transport,401,169.2,20872.0,13,Completed,20.5
+8,2026-05-06,Delta,Guwahati,VEH-017,Truck,Patrol,627,176.8,9070.0,8,Completed,7.2
+9,2026-02-06,Charlie,Leh,VEH-010,APC,Patrol,1162,110.8,18872.0,11,Completed,14.2
+10,2026-01-17,Delta,Pune,VEH-004,Truck,Patrol,1032,133.9,5040.0,8,Completed,9.5
+11,2026-04-05,Bravo,Leh,VEH-020,Truck,Maintenance,1004,205.2,38628.0,4,Completed,6.6
+12,2026-06-25,Delta,Pune,VEH-021,Jeep,Medical,566,30.7,9585.0,12,Completed,21.3
+13,2026-05-13,Charlie,Pune,VEH-004,Jeep,Maintenance,946,30.2,19131.0,3,Delayed,4.5
+14,2026-05-18,Charlie,Jaisalmer,VEH-009,Truck,Maintenance,474,23.9,49012.0,5,Completed,2.0
+15,2026-05-10,Charlie,Pune,VEH-008,Truck,Maintenance,830,146.4,29802.0,8,Completed,8.2
+16,2026-05-22,Charlie,Leh,VEH-020,Fuel_Tanker,Supply,775,95.0,23199.0,13,Completed,17.2
+17,2026-04-03,Alpha,Delhi,VEH-022,APC,Maintenance,315,171.5,27379.0,6,Delayed,19.4
+18,2026-01-24,Alpha,Delhi,VEH-022,Truck,Supply,334,149.3,39312.0,7,Completed,24.0
+19,2026-06-01,Bravo,Jaisalmer,VEH-029,Jeep,Transport,92,76.7,13097.0,0,Completed,7.1
+20,2026-03-23,Alpha,Guwahati,VEH-024,Ambulance,Transport,185,198.1,32002.0,1,Completed,9.8
+21,2026-04-01,Charlie,Delhi,VEH-010,APC,Patrol,532,168.9,43699.0,0,Completed,3.3
+22,2026-03-08,Delta,Jaisalmer,VEH-004,Fuel_Tanker,Supply,584,63.2,28835.0,1,Delayed,13.8
+23,2026-02-02,Delta,Pune,VEH-019,Fuel_Tanker,Supply,215,,22604.0,13,Completed,
+24,2026-06-16,Charlie,Leh,VEH-028,Ambulance,Maintenance,512,72.6,,13,Delayed,16.8
+25,2026-05-21,Echo,Pune,VEH-030,Ambulance,Patrol,733,38.9,12790.0,13,Delayed,14.3
+26,2026-04-26,Charlie,Leh,VEH-007,Truck,Patrol,294,,47329.0,0,Completed,9.4
+27,2026-03-14,Alpha,Guwahati,VEH-008,APC,Maintenance,419,206.3,27292.0,1,In Progress,22.0
+28,2026-05-29,Delta,Jaisalmer,VEH-002,APC,Supply,454,99.1,15416.0,4,Completed,11.9
+29,2026-04-09,Charlie,Jaisalmer,VEH-005,Truck,Maintenance,616,87.4,21209.0,9,Delayed,3.2
+30,2026-03-21,Delta,Delhi,VEH-017,Fuel_Tanker,Maintenance,452,161.9,29112.0,5,Completed,8.8
+31,2026-03-23,Charlie,Jaisalmer,VEH-017,Truck,Transport,890,123.9,27109.0,7,Completed,1.6
+32,2026-02-10,Charlie,Guwahati,VEH-012,Fuel_Tanker,Supply,406,206.3,35139.0,2,Completed,4.8
+33,2026-01-17,Alpha,Delhi,VEH-010,APC,Supply,532,172.8,13246.0,11,Completed,
+34,2026-04-10,Charlie,Pune,VEH-025,Truck,Patrol,468,108.1,32637.0,5,Completed,10.9
+35,2026-06-09,Delta,Jaisalmer,VEH-014,Ambulance,Transport,236,85.9,22412.0,1,In Progress,15.2
+36,2026-01-12,Bravo,Pune,VEH-025,Truck,Supply,829,217.1,47060.0,11,Completed,8.2
+37,2026-06-04,Delta,Pune,VEH-029,Ambulance,Transport,298,159.3,8317.0,14,Completed,10.1
+38,2026-05-29,Alpha,Jaisalmer,VEH-010,APC,Supply,370,209.5,7847.0,0,Completed,23.0
+39,2026-02-19,Bravo,Leh,VEH-007,Truck,Transport,956,30.5,23352.0,6,Completed,18.0
+40,2026-04-24,Charlie,Pune,VEH-029,Jeep,Supply,1140,187.9,25663.0,13,Completed,13.0
+41,2026-01-30,Echo,Delhi,VEH-020,APC,Medical,812,142.0,34699.0,11,In Progress,6.8
+42,2026-05-17,Bravo,Jaisalmer,VEH-009,Jeep,Supply,1102,31.2,20500.0,13,Completed,21.5
+43,2026-05-07,Bravo,Delhi,VEH-019,Truck,Supply,1028,131.5,45729.0,6,Completed,5.6
+44,2026-03-05,Charlie,Pune,VEH-016,Ambulance,Supply,587,152.5,23971.0,5,Completed,7.8
+45,2026-01-13,Echo,Pune,VEH-028,Ambulance,Maintenance,929,7.6,6902.0,11,Completed,21.8
+46,2026-06-24,Echo,Delhi,VEH-008,Fuel_Tanker,Supply,407,102.7,6401.0,2,Completed,12.7
+47,2026-03-22,Alpha,Pune,VEH-030,Jeep,Transport,563,182.5,48684.0,3,Delayed,17.8
+48,2026-06-10,Bravo,Jaisalmer,VEH-029,APC,Transport,652,68.5,,9,Completed,14.2
+49,2026-05-03,Echo,Pune,VEH-006,Ambulance,Transport,1154,103.6,47419.0,10,In Progress,15.7
+50,2026-05-21,Alpha,Delhi,VEH-005,Jeep,Medical,1022,100.1,14265.0,1,Completed,7.2
+51,2026-05-17,Echo,Delhi,VEH-016,APC,Maintenance,597,69.9,5123.0,8,Completed,5.8
+52,2026-02-05,Bravo,Jaisalmer,VEH-002,APC,Patrol,790,,15583.0,5,Delayed,7.7
+53,2026-03-07,Echo,Delhi,VEH-009,Ambulance,Maintenance,258,173.0,30928.0,8,In Progress,3.7
+54,2026-03-26,Bravo,Leh,VEH-014,Truck,Patrol,969,28.8,21681.0,15,Delayed,21.0
+55,2026-03-31,Charlie,Pune,VEH-030,Ambulance,Maintenance,673,219.4,39387.0,1,In Progress,6.8
+56,2026-01-08,Delta,Delhi,VEH-030,Ambulance,Transport,649,194.0,30744.0,15,Delayed,13.5
+57,2026-04-09,Alpha,Pune,VEH-005,Truck,Medical,924,66.0,20339.0,7,Delayed,19.0
+58,2026-01-28,Charlie,Delhi,VEH-027,Fuel_Tanker,Maintenance,767,184.9,31914.0,12,Completed,18.8
+59,2026-05-14,Charlie,Delhi,VEH-003,APC,Medical,105,27.9,48588.0,6,Delayed,10.5
+60,2026-05-03,Delta,Jaisalmer,VEH-023,Truck,Maintenance,360,219.8,20885.0,4,Completed,11.4
+61,2026-06-16,Echo,Pune,VEH-026,Fuel_Tanker,Transport,228,148.1,8095.0,12,Completed,23.9
+62,2026-05-15,Delta,Delhi,VEH-027,Truck,Supply,887,144.8,20735.0,11,Completed,16.2
+63,2026-03-07,Charlie,Leh,VEH-007,Fuel_Tanker,Transport,61,24.4,42086.0,2,In Progress,19.6
+64,2026-06-24,Charlie,Guwahati,VEH-027,Ambulance,Supply,259,197.9,11272.0,11,In Progress,21.7
+65,2026-03-15,Charlie,Guwahati,VEH-004,Truck,Maintenance,725,11.2,47483.0,12,Completed,18.9
+66,2026-02-28,Echo,Jaisalmer,VEH-016,APC,Patrol,840,56.8,29621.0,6,Delayed,4.4
+67,2026-06-12,Bravo,Jaisalmer,VEH-015,Truck,Patrol,614,35.7,30278.0,14,Delayed,13.5
+68,2026-03-08,Alpha,Leh,VEH-010,Ambulance,Patrol,1036,172.0,16193.0,10,Completed,2.4
+69,2026-01-14,Bravo,Pune,VEH-001,Truck,Medical,1105,47.6,46063.0,5,Completed,15.7
+70,2026-03-26,Alpha,Jaisalmer,VEH-024,APC,Transport,176,200.8,2284.0,0,Completed,22.9
+71,2026-05-24,Alpha,Leh,VEH-011,Fuel_Tanker,Maintenance,1144,146.1,15284.0,10,Delayed,12.3
+72,2026-02-04,Alpha,Delhi,VEH-020,APC,Transport,745,12.8,21211.0,3,Completed,10.4
+73,2026-03-25,Delta,Delhi,VEH-013,Ambulance,Patrol,771,6.2,24125.0,12,In Progress,0.9
+74,2026-01-24,Delta,Guwahati,VEH-012,Ambulance,Supply,132,16.1,23970.0,8,Completed,23.0
+75,2026-05-04,Delta,Jaisalmer,VEH-027,Fuel_Tanker,Supply,754,135.3,7822.0,7,In Progress,
+76,2026-03-27,Charlie,Jaisalmer,VEH-003,Fuel_Tanker,Patrol,877,177.3,11667.0,2,Completed,1.0
+77,2026-03-01,Delta,Jaisalmer,VEH-023,APC,Maintenance,705,56.3,5214.0,11,Delayed,5.9
+78,2026-02-10,Alpha,Pune,VEH-023,Truck,Transport,119,187.6,28837.0,2,Completed,1.6
+79,2026-04-12,Echo,Delhi,VEH-012,Fuel_Tanker,Maintenance,637,17.3,17868.0,6,Completed,10.9
+80,2026-05-01,Charlie,Delhi,VEH-008,Truck,Supply,1125,177.2,28506.0,13,Delayed,12.4
+81,2026-06-19,Echo,Leh,VEH-001,Jeep,Supply,874,204.5,29691.0,14,In Progress,7.5
+82,2026-03-20,Alpha,Jaisalmer,VEH-029,APC,Maintenance,182,171.0,35249.0,15,Delayed,1.2
+83,2026-01-29,Charlie,Pune,VEH-029,Jeep,Supply,1153,155.1,27578.0,15,Completed,2.7
+84,2026-05-30,Delta,Jaisalmer,VEH-008,Fuel_Tanker,Supply,1152,185.2,32574.0,8,Completed,9.2
+85,2026-04-24,Charlie,Jaisalmer,VEH-001,Ambulance,Transport,220,13.6,29564.0,3,Completed,1.5
+86,2026-05-07,Charlie,Guwahati,VEH-004,Jeep,Maintenance,965,48.4,32796.0,13,Completed,16.8
+87,2026-01-18,Alpha,Delhi,VEH-003,Jeep,Medical,500,31.9,31024.0,12,Completed,5.0
+88,2026-02-26,Bravo,Jaisalmer,VEH-025,Ambulance,Supply,721,113.5,16152.0,15,Delayed,7.2
+89,2026-05-19,Bravo,Jaisalmer,VEH-027,Fuel_Tanker,Maintenance,545,165.2,12691.0,10,Delayed,9.5
+90,2026-05-30,Bravo,Jaisalmer,VEH-005,Fuel_Tanker,Maintenance,944,140.5,39478.0,2,Delayed,10.0
+91,2026-03-20,Delta,Guwahati,VEH-023,APC,Maintenance,1197,188.0,,8,Delayed,0.0
+92,2026-05-25,Delta,Leh,VEH-006,APC,Maintenance,959,38.4,27683.0,7,Delayed,2.7
+93,2026-06-01,Delta,Guwahati,VEH-012,Fuel_Tanker,Patrol,1119,162.9,10250.0,13,Completed,20.7
+94,2026-03-11,Bravo,Leh,VEH-018,Fuel_Tanker,Maintenance,1137,46.5,21855.0,6,Completed,0.0
+95,2026-06-11,Echo,Jaisalmer,VEH-022,Jeep,Patrol,126,63.2,26718.0,5,Completed,12.2
+96,2026-02-21,Alpha,Jaisalmer,VEH-027,Ambulance,Maintenance,319,157.6,31488.0,1,Delayed,11.7
+97,2026-02-13,Bravo,Guwahati,VEH-002,Truck,Transport,872,215.7,26556.0,13,Completed,8.0
+98,2026-05-03,Alpha,Jaisalmer,VEH-006,Jeep,Medical,716,136.5,18352.0,12,Completed,10.4
+99,2026-04-25,Bravo,Leh,VEH-009,APC,Medical,79,16.7,48108.0,0,Completed,18.7
+100,2026-01-26,Echo,Delhi,VEH-010,Ambulance,Medical,132,137.5,25881.0,6,Completed,20.2
