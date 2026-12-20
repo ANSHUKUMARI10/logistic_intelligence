@@ -86,6 +86,30 @@ The primary objectives are:
 
 # 4. Key Features
 
+## 📸 Dashboard Preview
+
+Logistics Intelligence provides an interactive dashboard for exploring datasets, analysing numerical and categorical variables, identifying missing values, and examining relationships between variables.
+
+### Dashboard Overview
+![Dashboard Overview](assets/screenshots/dashboard-overview.webp)
+
+### Numerical Analysis
+Explore descriptive statistics, distributions, and outliers.
+![Numerical Analysis](assets/screenshots/numerical-analysis.webp)
+
+### Correlation Matrix
+Examine relationships between numerical variables.
+![Correlation Matrix](assets/screenshots/correlation-matrix.webp)
+
+### Category Analysis
+Explore categorical distributions and compare groups.
+![Category Analysis](assets/screenshots/category-analysis.webp)
+
+### Missing Value Analysis
+Identify missing values across dataset columns.
+![Missing Value Analysis](assets/screenshots/missing-values.webp)
+
+
 ## 4.1 Data Ingestion
 
 Supports loading structured data from:
@@ -152,6 +176,8 @@ For example:
 The query engine is designed to interpret supported questions, generate structured query plans, validate requested operations, and execute calculations using Pandas.
 
 This functionality is still under development and does not yet support every possible question.
+
+
 
 # 5. Technology Stack
 
